@@ -22,10 +22,18 @@ public class Kindle {
 
 
     public void turnPages(int numberOfPages) {
-        currentPage += numberOfPages;
+        int requestedPage = currentPage + numberOfPages;
 
-        if (currentPage > pageCount) {
+        if (requestedPage > pageCount) {
+            System.out.println("You were on : " + this);
+            System.out.println("Turning " + numberOfPages + " would take you past the last page.");
+
             currentPage = pageCount;
+
+            System.out.println("You are now on : " + this);
+
+        } else {
+            currentPage = requestedPage;
         }
     }
 
