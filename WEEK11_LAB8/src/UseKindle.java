@@ -17,7 +17,7 @@ public class UseKindle {
         aBook = new Kindle(numberOfPages);
         System.out.print("Initially                  : ");
         System.out.println(aBook);
-/*
+
 //----Do some reading
         aBook.turnPages();
         aBook.turnPages();
@@ -32,7 +32,7 @@ public class UseKindle {
         System.out.println(aBook);
 
 //----Try skip past the end of the book
-        aBook.turnPages(8);*/
+        aBook.turnPages(8);
     }
 //-------------------------------------------------------------------------------------------------
 }
