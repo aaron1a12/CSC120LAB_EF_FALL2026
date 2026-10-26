@@ -1,0 +1,8 @@
+// METHODS
+//1-PRIME
+//2-FIB
+//3-INPUT LOOP
+//4-MAIN
+
+
+

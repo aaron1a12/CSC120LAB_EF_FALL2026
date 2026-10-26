@@ -1,0 +1,12 @@
+1. main method: input data
+    1.1 Get depth
+    1.2 Get o2 percentage
+2. Compute PPO2 method
+    2.1 Compute ambient pressure = (depth / 33) + 1
+    2.2 oxygenPressure = ambientPressure * (double)percentageOxygenInGas / 100;
+3. Display warnings method
+    3.1 Compute oxygen pressure group (OPG)
+    3.2 Display warnings
+    3.3 Display OPG Status
+
+

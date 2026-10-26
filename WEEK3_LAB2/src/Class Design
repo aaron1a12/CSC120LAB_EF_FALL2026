@@ -1,0 +1,10 @@
+1. INPUT: Get user data
+    1.1 Get square side length in km
+    1.2 Get road length in km
+    1.3 Get kangaroo count
+2. PROCESS:
+    2.1 Calculate kangaroo density
+    2.2 Calculate surface area
+    2.3 Compute kill and injury estimate
+3. Output: Display the results
+    3.1 Print to screen the number of kills and injuries
