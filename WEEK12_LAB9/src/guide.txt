@@ -1,0 +1,125 @@
+//=================================================================================================
+// Class Person
+// Represents an individual with a name and an age.
+//=================================================================================================
+public class Person {
+//-------------------------------------------------------------------------------------------------
+    // Instance variables
+    private String name;
+    private int age;
+
+//-------------------------------------------------------------------------------------------------
+    //----Default constructor
+    public Person() {
+        this.name = "";
+        this.age = 0;
+    }
+
+    //----Constructor taking a name and age
+    public Person(String name, int age) {
+        this.name = name;
+        this.age = age;
+    }
+
+//-------------------------------------------------------------------------------------------------
+    //----Returns a string representation of the person
+    public String toString() {
+        String result;
+
+        result = this.name + " is " + this.age + " years old";
+        return result;
+    }
+
+    //----Mutator method to increment the age of the person
+    public void incrementAge() {
+        this.age = this.age + 1;
+    }
+
+    //----Accessor method to return the name of the person
+    public String getName() {
+        return this.name;
+    }
+
+    //----Accessor method to return the age of the person
+    public int getAge() {
+        return this.age;
+    }
+//-------------------------------------------------------------------------------------------------
+}
+
+
+//=================================================================================================
+// Class Family
+// Stores and manages a group of Person objects (up to 10 members).
+//=================================================================================================
+public class Family {
+//-------------------------------------------------------------------------------------------------
+    // Instance variables
+    private Person[] members;
+    private int numberOfPeople;
+
+//-------------------------------------------------------------------------------------------------
+    //----Default constructor initializes variables for a family of 0 people
+    public Family() {
+        this.members = new Person[10];
+        this.numberOfPeople = 0;
+    }
+
+//-------------------------------------------------------------------------------------------------
+    //----IO method to display all members of the family
+    public void display() {
+        int i;
+
+        for (i = 0; i < this.numberOfPeople; i++) {
+            System.out.println(this.members[i].toString());
+        }
+    }
+
+    //----Mutator method to add a person to the family
+    public boolean addPerson(String name, int age) {
+        boolean success;
+
+        //----Check if there is room left in the array
+        if (this.numberOfPeople < 10) {
+            this.members[this.numberOfPeople] = new Person(name, age);
+            this.numberOfPeople = this.numberOfPeople + 1;
+            success = true;
+        } else {
+            success = false;
+        }
+
+        return success;
+    }
+
+    //----Mutator method to process a birthday for a specific person
+    public void birthday(String name) {
+        int i;
+
+        //----Search for the person by name and increment their age
+        for (i = 0; i < this.numberOfPeople; i++) {
+            if (this.members[i].getName().equals(name)) {
+                this.members[i].incrementAge();
+            }
+        }
+    }
+
+    //----Accessor method to return the current number of people
+    public int getNumberOfPeople() {
+        return this.numberOfPeople;
+    }
+
+    //----Accessor method to return the total age of all people combined
+    public int getTotalAge() {
+        int total;
+        int i;
+
+        total = 0;
+
+        for (i = 0; i < this.numberOfPeople; i++) {
+            total = total + this.members[i].getAge();
+        }
+
+        return total;
+    }
+//-------------------------------------------------------------------------------------------------
+}
