@@ -1,0 +1,45 @@
+Title: Analysis and Design
+Name: Aaron Escobar
+Date: Monday, 11/16/2026
+LAB 11
+
+Object Oriented Design Process
+Analysis
+    Domain
+        main program
+        Girl
+        diamond
+    Function points
+        create a girl
+        check diamond value
+        add diamond
+        show girl/diamond information
+    Scenarios
+        user creates a named girl
+        user successfully adds diamonds to a named girl
+        user fails to add diamonds to a named girl
+Design
+    Classes and objects
+        Diamond
+        Girl
+    Data of objects and classes
+        Data of the Diamond class:
+            private int carats;
+            private double value;
+
+        Data of the Girl class:
+            private String name;
+            private Diamond ownedDiamond;
+
+    Methods of objects and classes
+        Methods of the Diamond class:
+            Default constructor.
+            Constructor with 2 parameters: carat and value
+            toString
+            getCarats
+            getValue
+        Methods of the Girl class:
+            Default constructor.
+            Constructor with 1 parameter: name
+            toString
+            giveDiamond
